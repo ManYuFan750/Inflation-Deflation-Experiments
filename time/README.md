@@ -8,4 +8,6 @@
 | --- | --- | --- | ---: | --- |
 | [T01](01-noise-schedule/) | 2026-12-16 | 固定、平滑递减、打乱前半程 | 9 | 初步报告 |
 
+三轮平均下来，**全程固定的最终 KS 最低**（0.004976），平滑递减的最终 L1 最低（0.037437）。递减组在三轮中的最终 KS 都低于打乱组。[查看四个训练时点的结果](01-noise-schedule/results/curve.csv)
+
 [读报告](01-noise-schedule/) · [详细分析](01-noise-schedule/details.md) · [查训练记录](01-noise-schedule/records/) · [查实验结果](01-noise-schedule/results/) · [下载图片](01-noise-schedule/figures/)
