@@ -1,4 +1,4 @@
-# Local environments and temporary files
+# 本地虚拟环境、运行缓存与临时文件
 .venv/
 __pycache__/
 .ipynb_checkpoints/
@@ -10,11 +10,13 @@ Thumbs.db
 *.tmp
 *.log
 
-# Private settings and large local artifacts
+# 私有配置与密钥
 .env
 .env.*
 *.pem
 *.key
+
+# 模型权重、原始数据包与本地备份
 *.pt
 *.pth
 *.ckpt
