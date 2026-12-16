@@ -8,4 +8,6 @@
 | --- | --- | --- | ---: | --- |
 | [S01](01-local-scale/) | 2026-12-16 | 固定、稀疏处加厚、密集处加厚、随机分配 | 12 | 初步报告 |
 
+三轮平均下来，**稀疏处加厚的整体 KS 最低**（0.004478）。与固定强度相比，整体 KS 降低了 3.9%，稀疏区自身的相对 L1 却上升了 8.9%。[查看四组的分区误差](01-local-scale/results/groups.csv)
+
 [读报告](01-local-scale/) · [查训练记录](01-local-scale/records/) · [查实验结果](01-local-scale/results/) · [下载图片](01-local-scale/figures/)
