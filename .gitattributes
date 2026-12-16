@@ -1,0 +1,6 @@
+*.md text eol=lf
+*.png binary
+*.csv -text
+*.json -text
+.gitattributes text eol=lf
+.gitignore text eol=lf

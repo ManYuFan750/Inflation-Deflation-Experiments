@@ -1,0 +1,27 @@
+# Local environments and temporary files
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.mpl/
+.cache/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Private settings and large local artifacts
+.env
+.env.*
+*.pem
+*.key
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.zip
+*.tar.gz
+*.npz
+*.npy
+checkpoints/
+backups/
